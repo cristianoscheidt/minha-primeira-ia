@@ -1,6 +1,6 @@
 # 🤖 Diário da Minha Primeira IA
 
-**Última atualização:** 01/12/2026 às 11:58 (UTC)
+**Última atualização:** 02/12/2026 às 12:00 (UTC)
 
-💪 Motivação: A disciplina é o andaime invisível que sustenta a grandiosidade silenciosa de quem prefere a vitória de longo prazo ao consolo do agora.
-⚡ Dica de produtividade: No planejamento semanal, reserve blocos "coringa" em branco para absorver imprevistos, evitando que um único contratempo desmorone toda a sua agenda.
+💪 Motivação: A superação autêntica não é a ausência de cicatrizes, mas a engenharia interna que transforma fraturas estruturais em pontos de sustentação.
+⚡ Dica de produtividade: Insira pausas estratégicas baseadas no seu ritmo ultradiano: trabalhe focado por 90 minutos e faça uma pausa de 15 minutos de olhos fechados e respiração profunda, sem consumir nenhuma tela.
