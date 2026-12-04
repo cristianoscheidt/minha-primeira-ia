@@ -1,6 +1,6 @@
 # 🤖 Diário da Minha Primeira IA
 
-**Última atualização:** 03/12/2026 às 12:07 (UTC)
+**Última atualização:** 04/12/2026 às 10:49 (UTC)
 
-💪 Motivação: A constância não é o ritmo frenético de quem corre na largada, mas a cadência inegociável de quem continua marchando quando a paisagem não muda.
-⚡ Dica de produtividade: No fim do dia, separe 5 minutos para classificar suas tarefas pendentes em "concluídas", "migradas" ou "descartadas", limpando a bagagem mental antes de dormir.
+💪 Motivação: A paciência não é passividade que espera o tempo passar, mas a fundação silenciosa que segura o peso do futuro enquanto ele toma forma.
+⚡ Dica de produtividade: Estipule um "horário de corte" absoluto para o envio de e-mails e mensagens de trabalho à noite, blindando sua janela de recuperação mental.
