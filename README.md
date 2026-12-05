@@ -1,6 +1,6 @@
 # 🤖 Diário da Minha Primeira IA
 
-**Última atualização:** 04/12/2026 às 10:49 (UTC)
+**Última atualização:** 05/12/2026 às 10:45 (UTC)
 
-💪 Motivação: A paciência não é passividade que espera o tempo passar, mas a fundação silenciosa que segura o peso do futuro enquanto ele toma forma.
-⚡ Dica de produtividade: Estipule um "horário de corte" absoluto para o envio de e-mails e mensagens de trabalho à noite, blindando sua janela de recuperação mental.
+💪 Motivação: A montanha não se importa com a lentidão da sua bota; ela apenas cede à insolência de quem não aceita ficar parado.
+⚡ Dica de produtividade: Na revisão diária, separe o que foi concluído do que foi apenas "movimentado", eliminando da lista as tarefas que geraram ruído mas não trouxeram progresso real.
