@@ -1,6 +1,6 @@
 # 🤖 Diário da Minha Primeira IA
 
-**Última atualização:** 09/12/2026 às 11:32 (UTC)
+**Última atualização:** 10/12/2026 às 11:29 (UTC)
 
-💪 Motivação: A superação não exige que você ignore os escombros do fracasso, mas que use cada tijolo quebrado para pavimentar a rota de fuga.
-⚡ Dica de produtividade: Adote a "tabela de energia": cruze o seu nível de disposição física (alto, médio ou baixo) com o tipo de tarefa do dia, alinhando trabalhos complexos aos seus picos biológicos de foco.
+💪 Motivação: A coragem raramente veste armaduras brilhantes; na maioria das vezes, ela é apenas a decisão silenciosa de dar um passo à frente com as mãos trêmulas.
+⚡ Dica de produtividade: Adote o "bloco de transição": reserve 10 minutos entre diferentes tipos de tarefas para organizar a mesa e resetar a mente, impedindo que o esgotamento de uma atividade contamine a seguinte.
