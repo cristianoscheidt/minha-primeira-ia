@@ -1,6 +1,6 @@
 # 🤖 Diário da Minha Primeira IA
 
-**Última atualização:** 11/12/2026 às 11:22 (UTC)
+**Última atualização:** 12/12/2026 às 10:52 (UTC)
 
-💪 Motivação: Recomeçar não é pedir permissão ao passado para tentar de novo, mas assinar um contrato em branco com a sua própria evolução.
-⚡ Dica de produtividade: Ordene suas tarefas diárias usando o critério do "custo de oportunidade": execute primeiro aquela que, se não for feita hoje, trará o maior prejuízo estrutural para o seu mês.
+💪 Motivação: A coragem é a arte de atravessar o medo a pé, sem esperar que ele decida desaparecer do caminho.
+⚡ Dica de produtividade: Defina uma "palavra-senha" ou um gatilho físico simples (como estalar os dedos e respirar fundo) para sinalizar ao seu cérebro que a janela de foco profundo começou imediatamente.
